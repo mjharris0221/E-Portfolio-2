@@ -67,13 +67,45 @@ li{
 /* About Section */
 #about{
     font-size: 62px;
-    background-color: #f0f0f0;
-    padding: 40px 0;
-    margin-bottom: 24px;
+    background-color: #f8ffdc;
+    padding: 20px 0;
+    margin-bottom: 10px;
 }
 .section__description{
     display: flex;
     justify-content: center;
     align-items: center; 
   
+}
+.about__image--wrapper{
+    width: 50%;
+    height: 30%;   
+    overflow: hidden;
+}
+.section__description--wrapper{
+    width: 60%;
+    padding: 16px;
+}
+.section__description--para{
+    font-size: 20px;
+    line-height: 1.5;
+    margin-bottom: 24px;
+}
+/* Discord Section */
+#discord{
+    font-size: 62px;
+    background-color: #cefeff;
+    padding: 20px 0;
+}
+#contact{
+    font-size: 62px;
+    background-color: #dce9ff;
+    padding: 20px 0;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 400px;
+    margin: 0 auto;
 }
