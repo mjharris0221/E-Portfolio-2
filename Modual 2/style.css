@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap')
+*{
+    padding : 0;
+    margin : 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 16px;
+    height: 60px;
+    background-color: #46ecf1;
+    align-items: center;
+}
+a{color: black;
+font-size: 16px;
+font-weight: 700;
+}
+header{
+    background-color: #c17af0;
+    height: calc(100vh - 60px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+}
+h1{
+    font-size: 64px;
+    margin  : 16px 0 24px 0;
+}    
+.subheader{
+    font-size: 32px;
+    margin  : 16px 0 24px 0;
+    }
+
+.logo{
+    width: 300px; 
+}
+button{
+    background-color: #05c7cf;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+ul{
+    display: flex;
+    list-style: none;
+    padding: 8px;
+    margin: 0;
+}
+li{
+    margin: 16px 10px;
+}
+.row{
+    width: 100%;
+    max-width: 800px;
+    align-items: center;
+    jicustify-content: center;
+    display: flex;
+    gap: 16px;
+}
+/* About Section */
+#about{
+    font-size: 62px;
+    background-color: #f8ffdc;
+    padding: 20px 0;
+    margin-bottom: 10px;
+}
+.section__description{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+  
+}
+.about__image--wrapper{
+    width: 50%;
+    height: 30%;   
+    overflow: hidden;
+}
+.section__description--wrapper{
+    width: 60%;
+    padding: 16px;
+}
+.section__description--para{
+    font-size: 20px;
+    line-height: 1.5;
+    margin-bottom: 24px;
+}
+/* Discord Section */
+#discord{
+    font-size: 62px;
+    background-color: #cefeff;
+    padding: 20px 0;
+}
+#contact{
+    font-size: 62px;
+    background-color: #dce9ff;
+    padding: 20px 0;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 400px;
+    margin: 0 auto;
+}
